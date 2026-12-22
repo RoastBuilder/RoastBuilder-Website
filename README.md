@@ -1,11 +1,11 @@
-<img width="93" height="81" alt="R" src="https://github.com/user-attachments/assets/14407fcb-db03-485a-bf66-14d556f241df" />
+<img width="181" height="153" alt="r" src="https://github.com/user-attachments/assets/290c718f-daf5-442f-9b31-58a437139fac" />
 
 
-# TurboBuilder
-Create extensions for TurboWarp using block-based coding.
+# RoastBuilder
+Create extensions for RoastMod using block-based coding.
 
 ## In development
-This project is not finished and is still being worked on. Expect bugs and problems that may prevent the site from working.
+There are more updates to come.
 
 ## Running locally
 
